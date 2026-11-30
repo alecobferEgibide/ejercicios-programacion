@@ -201,7 +201,7 @@ public class Main {
                 resultado = sc.nextDouble();
                 valido = true;
             } catch (InputMismatchException e) {
-                System.out.println("Entrada no válida. Introduce un número real (ej. 12.5 o 12,5 según configuración local).");
+                System.out.println("Entrada no válida. Introduce un número real (ej. 12,5).");
                 sc.next();
             }
         }
