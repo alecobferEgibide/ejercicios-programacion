@@ -1,0 +1,14 @@
+# Archivos compilados de Java
+*.class
+*.jar
+*.war
+
+# Carpetas de compilación e IDEs
+bin/
+out/
+target/
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
